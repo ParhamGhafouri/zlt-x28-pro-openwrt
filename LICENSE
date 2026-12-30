@@ -1,0 +1,12 @@
+Copyright (c) 2025-2026 Parham Ghafouri (Nilia Core). All Rights Reserved.
+
+This repository contains public documentation, showcase materials, and signed
+binary update releases (.ncpkg) for the Nilia Core X28 Pro Firmware Suite.
+
+Nilia Core proprietary software components, UI assets, scripts, binaries, and
+encrypted .ncpkg update packages are licensed strictly per hardware unit via a
+valid Nilia Core Device License and may not be redistributed, reverse-engineered,
+decrypted, or cloned onto unlicensed hardware without prior written authorization.
+
+Underlying OpenWrt system packages remain subject to their respective open-source
+licenses (GPLv2 / Apache-2.0 / MIT).
